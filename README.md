@@ -2,9 +2,9 @@
 
 ## About Me
 
-* Aspiring Software & Cloud Engineer
+* Aspiring Data Analyst 
 * Passionate about Web Development and Cloud Technologies
-* Building practical projects and completing industry job simulations
+* Building practical projects and exploring pratical world
 
 ## Skills
 
