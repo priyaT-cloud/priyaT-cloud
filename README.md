@@ -31,8 +31,8 @@ A responsive website showcasing my skills and projects.
 
 ## Connect With Me
 
-* LinkedIn: linkedin.com/in/priya-tcareer 
-* Portfolio: priya-portfolio.kesug.com
+* LinkedIn: https://linkedin.com/in/priya-tcareer 
+* Portfolio: https://priya-portfolio.kesug.com
 * Email: pt688273@gmail.com
 
 
